@@ -27,5 +27,9 @@
     "TURNSTILE_SITE_KEY": "0x4AAAAAAGSVoPjX6crBh9YA",
     "WHATSAPP_PHONE_NUMBER_ID": "mock",
   },
-  "observability": { "enabled": true },
+  "observability": {
+    "enabled": true,
+    "redact_query_string": true,
+    "issues": { "enabled": true },
+  },
 }
